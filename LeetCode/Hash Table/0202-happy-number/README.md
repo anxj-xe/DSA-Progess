@@ -10,8 +10,8 @@
 | Metric | Value | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `java` | - |
-| **Runtime** | 2 ms | Beats 23.7% |
-| **Memory** | 42.2 MB | Beats 59.2% |
+| **Runtime** | 1 ms | Beats 99.9% |
+| **Memory** | 41.6 MB | Beats 84.0% |
 
 ### Tags
 
