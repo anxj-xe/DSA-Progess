@@ -11,7 +11,7 @@
 | :--- | :--- | :--- |
 | **Language** | `java` | - |
 | **Runtime** | 0 ms | Beats 100.0% |
-| **Memory** | 43.6 MB | Beats 63.1% |
+| **Memory** | 44.1 MB | Beats 5.2% |
 
 ### Tags
 
