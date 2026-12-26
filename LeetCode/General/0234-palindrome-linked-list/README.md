@@ -10,36 +10,42 @@
 | Metric | Value | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `java` | - |
-| **Runtime** | 6 ms | Beats 34.5% |
-| **Memory** | 96 MB | Beats 31.5% |
+| **Runtime** | 6 ms | Beats 34.7% |
+| **Memory** | 96.5 MB | Beats 27.2% |
+
+### Tags
+
+`Linked List` `Two Pointers` `Stack` `Recursion`
 
 ## Problem Description
 
-Given the head of a singly linked list, return true if it is a palindrome or false otherwise.
+<p>Given the <code>head</code> of a singly linked list, return <code>true</code><em> if it is a </em><span data-keyword="palindrome-sequence"><em>palindrome</em></span><em> or </em><code>false</code><em> otherwise</em>.</p>
 
- 
-Example 1:
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+<img alt="" src="https://assets.leetcode.com/uploads/2021/03/03/pal1linked-list.jpg" style="width: 422px; height: 62px;" />
+<pre>
+<strong>Input:</strong> head = [1,2,2,1]
+<strong>Output:</strong> true
+</pre>
 
-Input: head = [1,2,2,1]
-Output: true
+<p><strong class="example">Example 2:</strong></p>
+<img alt="" src="https://assets.leetcode.com/uploads/2021/03/03/pal2linked-list.jpg" style="width: 182px; height: 62px;" />
+<pre>
+<strong>Input:</strong> head = [1,2]
+<strong>Output:</strong> false
+</pre>
 
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Example 2:
+<ul>
+	<li>The number of nodes in the list is in the range <code>[1, 10<sup>5</sup>]</code>.</li>
+	<li><code>0 &lt;= Node.val &lt;= 9</code></li>
+</ul>
 
-Input: head = [1,2]
-Output: false
-
-
- 
-Constraints:
-
-
-	The number of nodes in the list is in the range [1, 105].
-	0 <= Node.val <= 9
-
-
- 
-Follow up: Could you do it in O(n) time and O(1) space?
+<p>&nbsp;</p>
+<strong>Follow up:</strong> Could you do it in <code>O(n)</code> time and <code>O(1)</code> space?
 
 ---
 *Captured automatically by [CodeRelay](https://github.com).*
